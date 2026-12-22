@@ -1,6 +1,6 @@
 # Hi, I'm Maaz 👋
 
-I'm a Bachelor of Advanced Computing (Research and Development) (Honours) student at the Australian National University in Canberra, specialising in machine learning.
+I'm a Bachelor of Advanced Computing (Research and Development) (Honours) student at the Australian National University, specialising in machine learning.
 
 I like building things from first principles: a neural network with no deep learning framework, a path tracer in C++, and a trading pipeline that turns market data into images for a CNN.
 
